@@ -105,8 +105,6 @@ h1 { margin: 0 0 16px; font-size: 26px; color: var(--azul); }
 .cartao h3 { margin: 16px 0 4px; font-size: 15px; }
 .cartao > a { color: var(--primaria); text-decoration: none; }
 
-.login { max-width: 360px; margin: 80px auto; }
-
 .barra {
   display: flex;
   justify-content: space-between;
@@ -147,6 +145,7 @@ button:hover, .botao:hover { filter: brightness(0.92); }
   border: 1px solid var(--primaria);
 }
 button.pequeno { padding: 4px 10px; font-size: 13px; }
+.botao-largo { width: 100%; padding: 10px; margin-top: 8px; }
 
 .botoes {
   display: flex;
@@ -170,12 +169,24 @@ tbody tr:hover { background: #fafbfc; }
 tfoot td { border-bottom: 0; }
 tr.total td { font-weight: bold; font-size: 1.1em; }
 tr.destaque td { background: #fff8d6; }
+.rolagem { overflow-x: auto; }
 
 .acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .acoes form { margin: 0; }
 .acoes a { color: var(--primaria); text-decoration: none; }
 .acoes a.perigo { color: var(--perigo); }
-.rolagem { overflow-x: auto; }
+
+.acoes > a {
+  padding: 3px 10px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: 13px;
+}
+.acoes > a:hover { background: #eef4ff; }
+.acoes > a.perigo:hover { background: #fde8ea; }
+.acoes > a::before { content: "🔎 "; }
+.acoes > a[href$="/editar/"]::before { content: "✏️ "; }
+.acoes > a.perigo::before { content: "🗑️ "; }
 
 /* ---------- Busca e filtros ---------- */
 .busca { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0; }
@@ -215,6 +226,18 @@ input:focus, select:focus, textarea:focus {
 .acoes-pedido { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
 .acoes-pedido form { margin: 0; }
 .linha { display: flex; gap: 8px; }
+
+.form-grade {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 20px;
+}
+.form-grade > .errorlist,
+.form-grade > .form-acoes { grid-column: 1 / -1; }
+.form-grade > p:has(textarea),
+.form-grade > p:has(select[multiple]),
+.form-grade > p:has(input[maxlength="255"]) { grid-column: 1 / -1; }
+.form-acoes { margin-top: 8px; }
 
 /* ---------- Mensagens ---------- */
 .mensagem { padding: 12px 16px; border-radius: 4px; margin-bottom: 16px; }
@@ -259,6 +282,33 @@ input:focus, select:focus, textarea:focus {
 }
 .paginacao a { color: var(--primaria); text-decoration: none; }
 
+.atalhos { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 24px; }
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+a.kpi {
+  display: block;
+  background: var(--branco);
+  padding: 18px 20px;
+  border-radius: 8px;
+  border-top: 4px solid var(--primaria);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+a.kpi:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); }
+.kpi small { color: var(--suave); text-transform: uppercase; font-size: 12px; letter-spacing: 0.5px; }
+.kpi .valor { font-size: 28px; font-weight: bold; margin: 6px 0 2px; }
+.kpi .sub { color: var(--suave); font-size: 14px; }
+.kpi.verde { border-top-color: #2e9e5b; }
+.kpi.vermelho { border-top-color: var(--perigo); }
+.kpi.amarelo { border-top-color: var(--destaque); }
+
 /* ---------- Selos de status ---------- */
 .selo {
   display: inline-block;
@@ -273,7 +323,15 @@ input:focus, select:focus, textarea:focus {
 .selo.cancelado, .selo.cancelada, .selo.atrasada, .selo.nao_entregue { background: #fde8ea; color: var(--perigo); }
 .selo.encerrada { background: var(--borda); color: #555; }
 
-/* ---------- Celular ---------- */
+/* ---------- Login ---------- */
+.sem-menu { background: linear-gradient(135deg, var(--azul-escuro), var(--azul)); }
+.login { max-width: 360px; text-align: center; margin: 10vh auto; border-top: 4px solid var(--destaque); }
+.login .formulario { text-align: left; }
+.login-marca { font-size: 48px; }
+.login h1 { font-size: 22px; margin-bottom: 4px; }
+.login-sub { color: var(--suave); margin: 0 0 8px; }
+
+/* ---------- Celular (sempre por último) ---------- */
 @media (max-width: 800px) {
   .lateral {
     position: fixed;
@@ -282,67 +340,12 @@ input:focus, select:focus, textarea:focus {
     transition: left 0.2s;
     box-shadow: 2px 0 8px rgba(0, 0, 0, 0.3);
   }
+  
   body.menu-aberto .lateral { left: 0; }
   #abrir-menu { display: block; }
   .conteudo { padding: 16px 12px; }
   h1 { font-size: 22px; }
+  .form-grade { grid-template-columns: 1fr; }
 }
-
-.atalhos {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 16px 0 24px;
-}
-
-.kpis {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 16px;
-  margin-bottom: 24px;
-}
-
-a.kpi {
-  display: block;
-  background: var(--branco);
-  padding: 18px 20px;
-  border-radius: 8px;
-  border-top: 4px solid var(--primaria);
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
-  color: inherit;
-  text-decoration: none;
-  transition: transform 0.1s, box-shadow 0.1s;
-}
-a.kpi:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
-}
-.kpi small { color: var(--suave); text-transform: uppercase; font-size: 12px; letter-spacing: 0.5px; }
-.kpi .valor { font-size: 28px; font-weight: bold; margin: 6px 0 2px; }
-.kpi .sub { color: var(--suave); font-size: 14px; }
-.kpi.verde { border-top-color: #2e9e5b; }
-.kpi.vermelho { border-top-color: var(--perigo); }
-.kpi.amarelo { border-top-color: var(--destaque); }
-
-/* ---------- Login ---------- */
-.sem-menu { background: linear-gradient(135deg, var(--azul-escuro), var(--azul)); }
-.login { text-align: center; margin: 10vh auto; border-top: 4px solid var(--destaque); }
-.login .formulario { text-align: left; }
-.login-marca { font-size: 48px; }
-.login h1 { font-size: 22px; margin-bottom: 4px; }
-.login-sub { color: var(--suave); margin: 0 0 8px; }
-.botao-largo { width: 100%; padding: 10px; margin-top: 8px; }
-
-/* ---------- Botões de ação nas listas ---------- */
-.acoes > a {
-  padding: 3px 10px;
-  border: 1px solid currentColor;
-  border-radius: 4px;
-  font-size: 13px;
-}
-.acoes > a:hover { background: #eef4ff; }
-.acoes > a.perigo:hover { background: #fde8ea; }
-
-.acoes > a::before { content: "🔎 "; }
-.acoes > a[href$="/editar/"]::before { content: "✏️ "; }
-.acoes > a.perigo::before { content: "🗑️ "; }
+.principal { padding: 0 !important; margin: 0 !important; }
+.topo { margin: 0 !important; }

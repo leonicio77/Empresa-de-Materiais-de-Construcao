@@ -5,7 +5,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block titulo %}Materiais de Construção{% endblock %}</title>
-  <link rel="stylesheet" href="{% static 'css/estilo.css' %}?v=4"><div class="app {% if not user.is_authenticated %}sem-menu{% endif %}">
+  <link rel="stylesheet" href="{% static 'css/estilo.css' %}?v=9">
+  <link rel="stylesheet" href="{% static 'css/estilo.css' %}?v=9">
+  <link rel="stylesheet" href="{% static 'css/tema.css' %}?v=1">
+  <link rel="stylesheet" href="{% static 'css/tema.css' %}?v=2">
+  <link rel="stylesheet" href="{% static 'css/tema.css' %}?v=3">
+  </head>
+  <body>
+  <div class="app {% if not user.is_authenticated %}sem-menu{% endif %}">
 
   {% if user.is_authenticated %}
   <aside class="lateral">
@@ -58,8 +65,7 @@
     {% if user.is_authenticated %}
     <header class="topo">
       <button type="button" id="abrir-menu" aria-label="Abrir menu">☰</button>
-      <span class="usuario">Olá, <strong>{{ user.username }}</strong></span>
-      <form method="post" action="{% url 'logout' %}">
+      <span class="usuario"><span class="avatar">{{ user.username|first|upper }}</span><strong>{{ user.username }}</strong></span>      <form method="post" action="{% url 'logout' %}">
         {% csrf_token %}
         <button type="submit" class="secundario">Sair</button>
       </form>
@@ -83,6 +89,12 @@
   document.getElementById("abrir-menu").addEventListener("click", function () {
     document.body.classList.toggle("menu-aberto");
   });
+  setTimeout(function () {
+    document.querySelectorAll(".mensagem").forEach(function (m) {
+      m.classList.add("some");
+      setTimeout(function () { m.remove(); }, 400);
+    });
+  }, 6000);
 </script>
 {% endif %}
 </body>

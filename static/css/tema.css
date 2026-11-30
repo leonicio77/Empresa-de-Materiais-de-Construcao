@@ -1,0 +1,233 @@
+/* =========================================================
+   Refinamento visual. Carregado depois do estilo.css
+   ========================================================= */
+
+   :root {
+    --raio: 10px;
+    --sombra: 0 1px 2px rgba(16, 24, 40, 0.06), 0 1px 3px rgba(16, 24, 40, 0.1);
+    --sombra-forte: 0 6px 16px rgba(16, 24, 40, 0.12);
+  }
+  
+  html { scroll-behavior: smooth; }
+  
+  body {
+    font-size: 15px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  h1 { font-size: 24px; font-weight: 700; letter-spacing: -0.3px; }
+  h2 { font-size: 18px; font-weight: 600; color: var(--azul); }
+  
+  /* ---------- Menu lateral ---------- */
+  .lateral {
+    background: linear-gradient(180deg, #16294a 0%, #1a3158 100%);
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+  }
+  .marca { font-size: 16px; letter-spacing: 0.2px; }
+  .menu a {
+    margin: 1px 8px;
+    padding: 9px 12px;
+    border-left: 0;
+    border-radius: 8px;
+    transition: background 0.15s, color 0.15s;
+  }
+  .menu a.ativo {
+    background: rgba(242, 169, 0, 0.18);
+    color: #ffd166;
+    font-weight: 600;
+    box-shadow: inset 3px 0 0 var(--destaque);
+  }
+  .grupo { margin-top: 20px; }
+  
+  /* ---------- Barra do topo ---------- */
+  .topo {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 1px 3px rgba(16, 24, 40, 0.08);
+  }
+  
+  /* ---------- Cartões ---------- */
+  .cartao {
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+  }
+  .barra h1 { margin: 0; }
+  .barra { margin-bottom: 16px; }
+  
+  /* ---------- Botões ---------- */
+  button, .botao, .botao-perigo {
+    padding: 9px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.12);
+    transition: filter 0.15s, transform 0.05s, box-shadow 0.15s, background 0.15s;
+  }
+  button:hover, .botao:hover { box-shadow: 0 3px 8px rgba(16, 24, 40, 0.18); }
+  button:active, .botao:active { transform: translateY(1px); }
+  
+  .secundario { box-shadow: none; }
+  .secundario:hover { background: #eef4ff; filter: none; }
+  button.pequeno { padding: 5px 12px; border-radius: 6px; }
+  
+  button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 3px solid rgba(47, 111, 219, 0.4);
+    outline-offset: 2px;
+  }
+  
+  /* ---------- Tabelas ---------- */
+  .cartao table { font-size: 14.5px; }
+  th {
+    padding: 12px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    background: #f4f6f9;
+    white-space: nowrap;
+  }
+  td { padding: 12px 14px; vertical-align: middle; }
+  tbody tr:nth-child(even) { background: #fafbfc; }
+  tbody tr:hover { background: #f0f5ff; }
+  tr.destaque td { background: #fff3bf; }
+  td[colspan] { text-align: center; color: var(--suave); padding: 28px 14px; }
+  tfoot td { padding: 8px 14px; }
+  
+  /* ---------- Ações nas listas ---------- */
+  .acoes > a {
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-weight: 600;
+    transition: background 0.15s;
+  }
+  
+  /* ---------- Busca e filtros ---------- */
+  .busca {
+    padding: 12px;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+  }
+  .busca input[type="text"] { border-radius: 999px; padding: 9px 16px; }
+  
+  /* ---------- Formulários ---------- */
+  input, select, textarea {
+    padding: 9px 12px;
+    border-radius: 8px;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  input:hover, select:hover, textarea:hover { border-color: #a9b4c2; }
+  input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primaria);
+    box-shadow: 0 0 0 3px rgba(47, 111, 219, 0.2);
+  }
+  .formulario label { font-size: 14px; color: #374151; }
+  .formulario h1 { padding-bottom: 12px; border-bottom: 1px solid var(--borda); }
+  
+  /* ---------- Selos de status ---------- */
+  .selo {
+    padding: 3px 12px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .selo::before {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-right: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+  
+  /* ---------- Mensagens ---------- */
+  .mensagem {
+    border-radius: 8px;
+    border-left: 4px solid currentColor;
+    box-shadow: var(--sombra);
+  }
+  
+  /* ---------- Painel ---------- */
+  a.kpi {
+    border: 1px solid var(--borda);
+    border-top-width: 4px;
+    border-radius: var(--raio);
+    box-shadow: var(--sombra);
+  }
+  a.kpi:hover { box-shadow: var(--sombra-forte); }
+  .kpi .valor { font-size: 30px; letter-spacing: -0.5px; }
+  .lista-simples li:last-child { border-bottom: 0; }
+  
+  /* ---------- Paginação ---------- */
+  .paginacao a {
+    padding: 6px 14px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background: var(--branco);
+  }
+  .paginacao a:hover { background: #eef4ff; }
+  
+  /* ---------- Login ---------- */
+  .login { box-shadow: var(--sombra-forte); border-radius: 14px; padding: 32px 28px; }
+  
+  /* ---------- Celular ---------- */
+  @media (max-width: 800px) {
+    body { font-size: 14.5px; }
+    .cartao table { font-size: 13.5px; }
+    th, td { padding: 10px 10px; }
+    .busca { padding: 10px; }
+    .kpi .valor { font-size: 26px; }
+  }
+
+  /* Texto dos botões que são links */
+a.botao { color: #fff; text-decoration: none; }
+a.botao.secundario { color: var(--primaria); }
+
+/* ---------- Avatar do usuário ---------- */
+.usuario { display: flex; align-items: center; }
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primaria), var(--azul));
+  color: #fff;
+  font-weight: 700;
+}
+
+/* ---------- Ícones nos cartões do painel ---------- */
+a.kpi { position: relative; overflow: hidden; }
+.kpi-icone {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #eef4ff;
+  font-size: 22px;
+}
+.kpi.verde .kpi-icone { background: #e3f5e8; }
+.kpi.vermelho .kpi-icone { background: #fde8ea; }
+.kpi.amarelo .kpi-icone { background: #fff3cd; }
+
+/* ---------- Mensagens que somem ---------- */
+.mensagem { transition: opacity 0.4s; }
+.mensagem.some { opacity: 0; }
+
+/* ---------- Detalhes ---------- */
+::selection { background: #cfe0ff; }
+.conteudo > h1:first-child { margin-top: 4px; }

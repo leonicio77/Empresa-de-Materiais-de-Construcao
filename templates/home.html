@@ -3,8 +3,9 @@
 {% block titulo %}Início{% endblock %}
 
 {% block conteudo %}
-<h1>Olá, {{ user.username }}</h1>
-<p class="resumo">{{ hoje|date:"l, d/m/Y" }}</p>
+{% now "G" as hora %}
+<h1>{% if hora|add:0 < 12 %}Bom dia{% elif hora|add:0 < 18 %}Boa tarde{% else %}Boa noite{% endif %}, {{ user.username }}!</h1>
+<p class="resumo">{{ hoje|date:"l, d \d\e F \d\e Y" }}</p>
 
 {% if not areas %}
   <div class="cartao">
@@ -23,6 +24,7 @@
 <div class="kpis">
   {% if "vendas" in areas %}
   <a class="kpi verde" href="{% url 'venda_lista' %}">
+    <span class="kpi-icone">💰</span>
     <small>Vendas de hoje</small>
     <div class="valor">R$ {{ vendas_hoje_total|floatformat:2 }}</div>
     <div class="sub">{{ vendas_hoje_qtd }} venda{{ vendas_hoje_qtd|pluralize }} concluída{{ vendas_hoje_qtd|pluralize }}</div>
@@ -31,6 +33,7 @@
 
   {% if "despesas" in areas %}
   <a class="kpi vermelho" href="{% url 'despesa_lista' %}">
+    <span class="kpi-icone">💸</span>
     <small>Contas atrasadas</small>
     <div class="valor">R$ {{ despesas_atrasadas_total|floatformat:2 }}</div>
     <div class="sub">
@@ -41,6 +44,7 @@
 
   {% if "estoque" in areas %}
   <a class="kpi amarelo" href="{% url 'produto_lista' %}">
+    <span class="kpi-icone">📦</span>
     <small>Estoque baixo</small>
     <div class="valor">{% if estoque_critico|length >= 10 %}10+{% else %}{{ estoque_critico|length }}{% endif %}</div>
     <div class="sub">produto{{ estoque_critico|length|pluralize }} no mínimo ou abaixo</div>
@@ -49,6 +53,7 @@
 
   {% if "entregas" in areas %}
   <a class="kpi azul" href="{% url 'entrega_lista' %}">
+    <span class="kpi-icone">🚚</span>
     <small>Entregas pendentes</small>
     <div class="valor">{% if entregas_pendentes|length >= 10 %}10+{% else %}{{ entregas_pendentes|length }}{% endif %}</div>
     <div class="sub">pendentes ou em rota</div>

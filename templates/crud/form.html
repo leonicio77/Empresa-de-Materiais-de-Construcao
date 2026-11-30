@@ -3,13 +3,15 @@
 {% block titulo %}{{ nome|capfirst }}{% endblock %}
 
 {% block conteudo %}
-<div class="cartao formulario">
+<div class="cartao formulario formulario-largo">
   <h1>{{ nome|capfirst }}: {% if object %}editar{% else %}novo cadastro{% endif %}</h1>
-  <form method="post">
+  <form method="post" class="form-grade">
     {% csrf_token %}
     {{ form.as_p }}
-    <button type="submit">Salvar</button>
-    <a href="{% url url_lista %}">Cancelar</a>
+    <div class="form-acoes">
+      <button type="submit">Salvar</button>
+      <a href="{% url url_lista %}">Cancelar</a>
+    </div>
   </form>
 </div>
 {% endblock %}

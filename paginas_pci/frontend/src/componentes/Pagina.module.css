@@ -1,0 +1,128 @@
+.conteudo {
+  flex: 1;
+  width: 100%;
+  max-width: var(--pci-largura-max);
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+.cabecalho {
+  margin-bottom: 1rem;
+}
+
+.cabecalho:not(:has(p)) {
+  margin-bottom: 0;
+}
+
+.somenteLeitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.cabecalho p {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;
+  color: var(--pci-texto-mudo);
+}
+
+.secao {
+  margin-bottom: 2rem;
+}
+
+.secaoCabecalho {
+  margin-bottom: 1rem;
+}
+
+.secaoCabecalho h2 {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--pci-texto-suave);
+}
+
+.secaoCabecalho p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--pci-texto-mudo);
+}
+
+/* Celular: sempre uma coluna */
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* Celular: seção de 3+ colunas fica com 2 (ex.: 4 números em 2×2) */
+.gridLargo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: var(--pci-grid);
+  }
+
+  /* Repetida depois de .grid: mesma especificidade, a última vence até 1023px */
+  .gridLargo {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .gridLargo {
+    grid-template-columns: var(--pci-grid);
+  }
+}
+
+@media (min-width: 640px) {
+  .conteudo {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .conteudo {
+    padding-inline: 2rem;
+  }
+}
+
+/* Seção em abas: rola na horizontal no celular quando não cabem */
+.abas {
+  display: flex;
+  gap: 0.25rem;
+  margin-bottom: 1rem;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--pci-borda);
+}
+
+.aba {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  font: inherit;
+  font-weight: 500;
+  color: var(--pci-texto-mudo);
+  cursor: pointer;
+}
+
+.aba:hover {
+  color: var(--pci-texto);
+}
+
+.aba:focus-visible {
+  outline: 2px solid var(--pci-cor-primaria);
+  outline-offset: -2px;
+}
+
+.abaAtiva {
+  color: var(--pci-cor-primaria);
+  border-bottom-color: var(--pci-cor-primaria);
+}

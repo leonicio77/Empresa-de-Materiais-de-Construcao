@@ -1,0 +1,84 @@
+.veu {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: rgb(17 24 39 / 0.45);
+}
+
+.folha {
+  display: flex;
+  flex-direction: column;
+  max-height: 85vh;
+  max-height: 85dvh;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  background: var(--pci-superficie);
+  border-radius: var(--pci-raio-lg) var(--pci-raio-lg) 0 0;
+  box-shadow: var(--pci-sombra-lg);
+  outline: none;
+}
+
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.25rem 0.5rem 0.25rem 1rem;
+  border-bottom: 1px solid var(--pci-borda);
+}
+
+.cabecalho h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.fechar {
+  min-width: 3rem;
+  min-height: 3rem;
+  border: 0;
+  border-radius: var(--pci-raio);
+  background: none;
+  color: var(--pci-texto-mudo);
+  font-size: 1.125rem;
+  cursor: pointer;
+}
+
+.fechar:focus-visible {
+  outline: none;
+  box-shadow: var(--pci-foco);
+}
+
+.conteudo {
+  overflow-y: auto;
+  padding: 0.25rem 1rem 1rem;
+}
+
+@media (min-width: 768px) {
+  .veu {
+    flex-direction: row;
+  }
+
+  .folha {
+    width: min(24rem, 100vw);
+    max-height: none;
+    height: 100%;
+    margin-left: auto;
+    border-radius: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .folha {
+    animation: subir 0.18s ease-out;
+  }
+}
+
+@keyframes subir {
+  from {
+    transform: translateY(1rem);
+    opacity: 0.6;
+  }
+}

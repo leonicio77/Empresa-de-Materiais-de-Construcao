@@ -1,0 +1,152 @@
+/* ── Carregando ── */
+.carregando {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 2rem 0;
+  color: var(--pci-texto-fraco);
+  font-size: 0.875rem;
+}
+
+.spinner {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid var(--pci-cor-primaria);
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: pci-girar 0.8s linear infinite;
+  flex-shrink: 0;
+}
+
+.spinnerPequeno {
+  composes: spinner;
+  width: 1rem;
+  height: 1rem;
+  border-color: currentColor;
+  border-top-color: transparent;
+}
+
+/* ── Mensagens ── */
+.vazio {
+  padding: 1rem 0;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--pci-texto-mudo);
+  margin: 0;
+}
+
+.erro {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--pci-vermelho-escuro);
+  background: var(--pci-vermelho-claro);
+  border: 1px solid color-mix(in srgb, var(--pci-vermelho) 25%, white);
+  border-radius: var(--pci-raio);
+}
+
+.avisoCache {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--pci-amarelo-escuro);
+}
+
+/* ── Botão ── */
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.4rem 0.8rem;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25rem;
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: var(--pci-raio);
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s, opacity 0.15s;
+}
+
+.botao:focus-visible {
+  outline: none;
+  box-shadow: var(--pci-foco);
+}
+
+.botao:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.primario { background: var(--pci-cor-primaria); color: #fff; }
+.primario:hover:not(:disabled) { background: var(--pci-cor-primaria-hover); }
+
+.secundario { background: var(--pci-superficie); color: var(--pci-texto-suave); border-color: var(--pci-borda-forte); }
+.secundario:hover:not(:disabled) { background: var(--pci-superficie-alt); }
+
+.sucesso { background: var(--pci-verde); color: #fff; }
+.sucesso:hover:not(:disabled) { background: var(--pci-verde-escuro); }
+
+.perigo { background: var(--pci-vermelho); color: #fff; }
+.perigo:hover:not(:disabled) { background: var(--pci-vermelho-escuro); }
+
+.link { background: transparent; color: var(--pci-cor-primaria); padding-inline: 0.25rem; }
+.link:hover:not(:disabled) { text-decoration: underline; }
+
+/* ── Notificações (toasts) ── */
+.notificacoes {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: min(24rem, calc(100vw - 2rem));
+}
+
+.notificacao {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  background: var(--pci-superficie);
+  border: 1px solid var(--pci-borda);
+  border-left: 4px solid var(--pci-verde);
+  border-radius: var(--pci-raio);
+  box-shadow: var(--pci-sombra-lg);
+}
+
+.notificacaoErro {
+  composes: notificacao;
+  border-left-color: var(--pci-vermelho);
+}
+
+.notificacaoAviso {
+  composes: notificacao;
+  border-left-color: var(--pci-amarelo);
+}
+
+.notificacao > span,
+.notificacaoErro > span,
+.notificacaoAviso > span {
+  flex: 1;
+}
+
+.fechar {
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1;
+  color: var(--pci-texto-fraco);
+  background: none;
+  border: 0;
+  cursor: pointer;
+}

@@ -1,0 +1,75 @@
+/*
+ * Tokens de design do paginas_pci. Todo componente usa estas variáveis;
+ * --pci-cor-primaria é sobrescrita em tempo de execução com
+ * Aplicacao.cor_primaria (ver main.tsx).
+ */
+:root {
+  --pci-cor-primaria: #3b82f6;
+  --pci-cor-primaria-hover: color-mix(in srgb, var(--pci-cor-primaria) 85%, black);
+  --pci-cor-primaria-suave: color-mix(in srgb, var(--pci-cor-primaria) 12%, white);
+
+  /* Neutros */
+  --pci-fundo: #f9fafb;
+  --pci-superficie: #ffffff;
+  --pci-superficie-alt: #f3f4f6;
+  --pci-borda: #e5e7eb;
+  --pci-borda-forte: #d1d5db;
+  --pci-texto: #1f2937;
+  --pci-texto-suave: #4b5563;
+  --pci-texto-mudo: #6b7280;
+  --pci-texto-fraco: #9ca3af;
+
+  /* Paleta (configuracao.cor): base / claro / escuro */
+  --pci-azul: #2563eb;     --pci-azul-claro: #dbeafe;     --pci-azul-escuro: #1e40af;
+  --pci-verde: #16a34a;    --pci-verde-claro: #dcfce7;    --pci-verde-escuro: #166534;
+  --pci-amarelo: #ca8a04;  --pci-amarelo-claro: #fef9c3;  --pci-amarelo-escuro: #854d0e;
+  --pci-vermelho: #dc2626; --pci-vermelho-claro: #fee2e2; --pci-vermelho-escuro: #991b1b;
+  --pci-roxo: #9333ea;     --pci-roxo-claro: #f3e8ff;     --pci-roxo-escuro: #6b21a8;
+  --pci-ciano: #0891b2;    --pci-ciano-claro: #cffafe;    --pci-ciano-escuro: #155e75;
+  --pci-rosa: #db2777;     --pci-rosa-claro: #fce7f3;     --pci-rosa-escuro: #9d174d;
+  --pci-laranja: #ea580c;  --pci-laranja-claro: #ffedd5;  --pci-laranja-escuro: #9a3412;
+  --pci-cinza: #4b5563;    --pci-cinza-claro: #f3f4f6;    --pci-cinza-escuro: #1f2937;
+
+  /* Forma */
+  --pci-raio-sm: 6px;
+  --pci-raio: 8px;
+  --pci-raio-lg: 12px;
+  --pci-sombra: 0 1px 2px rgb(0 0 0 / 0.06);
+  --pci-sombra-md: 0 4px 12px rgb(0 0 0 / 0.08);
+  --pci-sombra-lg: 0 10px 25px rgb(0 0 0 / 0.12);
+  --pci-foco: 0 0 0 3px color-mix(in srgb, var(--pci-cor-primaria) 35%, transparent);
+
+  /* Tipografia */
+  --pci-fonte: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --pci-largura-max: 80rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--pci-fonte);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--pci-texto);
+  background: var(--pci-fundo);
+  -webkit-font-smoothing: antialiased;
+}
+
+#paginas-pci-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes pci-girar {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pci-pulsar {
+  50% { opacity: 0.5; }
+}

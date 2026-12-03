@@ -1,7 +1,10 @@
 asgiref==3.13.0
 charset-normalizer==3.5.3
 Django==5.2.19
+django-nested-admin==4.1.6
+djangorestframework==3.18.3
 pillow==13.0.0
+python-monkey-business==1.1.0
 reportlab==5.1.0
 sqlparse==0.6.1
 tzdata==2026.6

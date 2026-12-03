@@ -1,0 +1,81 @@
+/*
+ * Classes para as extensões da app hospedeira (bloco `extensao`), que
+ * desenham HTML sem os CSS modules da casca. Só tokens --pci-*; prefixo
+ * pci-x- para não colidir com nada. Contrato no README do paginas_pci.
+ */
+.pci-x { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.pci-x-cartao {
+  background: var(--pci-superficie);
+  border: 1px solid var(--pci-borda);
+  border-radius: var(--pci-raio-lg);
+  box-shadow: var(--pci-sombra);
+  padding: 1rem;
+}
+
+.pci-x-titulo { margin: 0 0 0.5rem; font-size: 1rem; font-weight: 600; color: var(--pci-texto); }
+.pci-x-texto { margin: 0; color: var(--pci-texto-suave); font-size: 0.9rem; }
+.pci-x-mudo { color: var(--pci-texto-mudo); font-size: 0.85rem; }
+
+.pci-x-acoes { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+.pci-x-botao {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem;
+  min-height: 2.75rem; padding: 0.5rem 1rem;
+  border: 1px solid var(--pci-borda-forte); border-radius: var(--pci-raio);
+  background: var(--pci-superficie); color: var(--pci-texto);
+  font: inherit; font-weight: 500; cursor: pointer; text-decoration: none;
+}
+.pci-x-botao:hover { background: var(--pci-superficie-alt); }
+.pci-x-botao:focus-visible { outline: none; box-shadow: var(--pci-foco); }
+.pci-x-botao:disabled { opacity: 0.55; cursor: not-allowed; }
+.pci-x-botao--primario { background: var(--pci-cor-primaria); border-color: var(--pci-cor-primaria); color: #fff; }
+.pci-x-botao--primario:hover { background: var(--pci-cor-primaria-hover); }
+.pci-x-botao--perigo { color: var(--pci-vermelho-escuro); border-color: var(--pci-vermelho-claro); }
+.pci-x-botao--perigo:hover { background: var(--pci-vermelho-claro); }
+.pci-x-botao--bloco { width: 100%; }
+
+.pci-x-lista { list-style: none; margin: 0; padding: 0; }
+.pci-x-lista > li {
+  display: flex; justify-content: space-between; align-items: center; gap: 0.75rem;
+  padding: 0.6rem 0; border-top: 1px solid var(--pci-borda);
+}
+.pci-x-lista > li:first-child { border-top: 0; }
+
+.pci-x-dados { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 1rem; margin: 0; font-size: 0.9rem; }
+.pci-x-dados dt { color: var(--pci-texto-mudo); }
+.pci-x-dados dd { margin: 0; text-align: right; color: var(--pci-texto); }
+
+.pci-x-selo {
+  display: inline-flex; align-items: center; gap: 0.25rem;
+  padding: 0.1rem 0.5rem; border-radius: 999px;
+  font-size: 0.75rem; font-weight: 600; white-space: nowrap;
+  background: var(--pci-cinza-claro); color: var(--pci-cinza-escuro);
+}
+.pci-x-selo--verde { background: var(--pci-verde-claro); color: var(--pci-verde-escuro); }
+.pci-x-selo--amarelo { background: var(--pci-amarelo-claro); color: var(--pci-amarelo-escuro); }
+.pci-x-selo--vermelho { background: var(--pci-vermelho-claro); color: var(--pci-vermelho-escuro); }
+.pci-x-selo--azul { background: var(--pci-azul-claro); color: var(--pci-azul-escuro); }
+
+.pci-x-vazio { padding: 1.5rem 1rem; text-align: center; color: var(--pci-texto-mudo); }
+
+.pci-x-campo {
+  width: 100%; min-height: 2.75rem; padding: 0.5rem 0.75rem;
+  border: 1px solid var(--pci-borda-forte); border-radius: var(--pci-raio);
+  font: inherit; color: var(--pci-texto); background: var(--pci-superficie);
+}
+.pci-x-campo:focus { outline: none; box-shadow: var(--pci-foco); border-color: var(--pci-cor-primaria); }
+
+/* QR: fundo branco e margem de silêncio para a leitura. */
+.pci-x-qr {
+  display: flex; justify-content: center; align-self: center;
+  padding: 1rem; background: #fff; border-radius: var(--pci-raio);
+}
+.pci-x-qr img, .pci-x-qr canvas { display: block; max-width: 100%; height: auto; }
+
+/* Tela cheia (QR para o motorista ler de perto). */
+.pci-x-tela-cheia {
+  position: fixed; inset: 0; z-index: 1000;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem;
+  padding: 1rem; background: #fff;
+}

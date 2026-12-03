@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="{{ csrf_token }}">
+    <meta name="theme-color" content="{{ aplicacao.cor_primaria|default:'#3B82F6' }}">
+    <title>{{ barra_titulo }}</title>
+    {% if pagina.meta_description %}
+    <meta name="description" content="{{ pagina.meta_description }}">
+    {% endif %}
+
+    <!-- Bundle React do componente (frontend/ → npm run build) -->
+    {% for css in bundle_css %}
+    <link rel="stylesheet" href="{{ css }}">
+    {% endfor %}
+
+    {% comment %}
+        Ponto de extensão. Para trocar o cabeçalho de autenticação padrão
+        (Bearer com localStorage "access_token"), defina antes do bundle:
+            <script>window.PaginasPCI = { getAuthHeaders: () => ({...}) };</script>
+    {% endcomment %}
+    {% block head_extra %}{% endblock %}
+</head>
+<body>
+    <div id="paginas-pci-root">
+        <noscript>Esta página precisa de JavaScript habilitado.</noscript>
+    </div>
+
+    {{ dados_pagina|json_script:"paginas-pci-dados" }}
+
+    {% if bundle_js %}
+    <script type="module" src="{{ bundle_js }}"></script>
+    {% else %}
+    <p style="font-family: sans-serif; padding: 1rem; color: #b91c1c;">
+        paginas_pci: bundle do frontend não encontrado. Rode
+        <code>npm ci &amp;&amp; npm run build</code> em <code>paginas_pci/frontend</code>.
+    </p>
+    {% endif %}
+
+    {% comment %}
+        SW autônomo: só para apps que NÃO têm Service Worker próprio. Uma app
+        PWA deve importar paginas-pci-sw.js no SW dela (ver documentação);
+        registrar este aqui substituiria o SW da app no mesmo escopo.
+    {% endcomment %}
+    {% if registrar_sw %}
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('{% url "paginas-sw" %}?autonomo=1');
+        }
+    </script>
+    {% endif %}
+
+    {% block scripts_extra %}{% endblock %}
+</body>
+</html>

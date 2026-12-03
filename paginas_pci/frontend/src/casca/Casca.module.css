@@ -1,0 +1,307 @@
+.casca {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 3.5rem;
+  padding: env(safe-area-inset-top, 0px) max(0.5rem, env(safe-area-inset-right, 0px)) 0 max(0.25rem, env(safe-area-inset-left, 0px));
+  background: var(--pci-superficie);
+  border-bottom: 1px solid var(--pci-borda);
+}
+
+.topoFlutuante {
+  position: fixed;
+  inset: 0 auto auto 0;
+  background: transparent;
+  border: 0;
+}
+
+.botaoIcone {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-width: 3rem;
+  min-height: 3rem;
+  border: 0;
+  border-radius: var(--pci-raio);
+  background: none;
+  color: var(--pci-cor-primaria);
+  font-size: 1.25rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Tela cheia: o voltar flutua sobre o conteúdo e precisa de fundo próprio para contrastar */
+.topoFlutuante .botaoIcone {
+  margin: 0.5rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--pci-superficie) 85%, transparent);
+  box-shadow: var(--pci-sombra-md);
+}
+
+.titulo {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font-size: 1rem;
+  font-weight: 600;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.contexto {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  max-width: 45vw;
+  min-height: 2.5rem;
+  padding: 0 0.75rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--pci-cor-primaria-suave);
+  color: var(--pci-cor-primaria-hover);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Sem opções o chip é só texto: não parece clicável */
+span.contexto {
+  cursor: default;
+}
+
+.contexto span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.conteudo {
+  flex: 1;
+}
+
+.comBarra .conteudo {
+  padding-bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+}
+
+.barra {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 30;
+  display: grid;
+  /* Grade fixa de 5 colunas: cada item diz a sua em --coluna (ver Casca.tsx). */
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: end;
+  padding: 0.25rem max(0.25rem, env(safe-area-inset-right, 0px)) calc(0.25rem + env(safe-area-inset-bottom, 0px)) max(0.25rem, env(safe-area-inset-left, 0px));
+  background: var(--pci-superficie);
+  border-top: 1px solid var(--pci-borda);
+}
+
+.barra > * {
+  grid-column: var(--coluna);
+}
+
+.atalho,
+.registrar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.125rem;
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0.25rem;
+  border: 0;
+  border-radius: var(--pci-raio);
+  background: none;
+  color: var(--pci-texto-mudo);
+  font: inherit;
+  font-size: 0.625rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.atalho i {
+  font-size: 1.25rem;
+}
+
+.atalho span,
+.registrar span {
+  max-width: 100%;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  text-align: center;
+  line-height: 1.15;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.ativo {
+  color: var(--pci-cor-primaria);
+  font-weight: 600;
+}
+
+.registrar {
+  color: var(--pci-cor-primaria);
+  font-weight: 600;
+}
+
+.registrar i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  margin-top: -1.5rem;
+  border-radius: 50%;
+  background: var(--pci-cor-primaria);
+  color: #fff;
+  font-size: 1.5rem;
+  box-shadow: var(--pci-sombra-md);
+}
+
+.botaoIcone:focus-visible,
+.contexto:focus-visible,
+.atalho:focus-visible,
+.registrar:focus-visible,
+.linha:focus-visible {
+  outline: none;
+  box-shadow: var(--pci-foco);
+}
+
+/* Listas dentro das folhas */
+.lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.grupo {
+  margin: 0.75rem 0 0.25rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pci-texto-mudo);
+}
+
+.linha {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 3rem;
+  margin: 0;
+  padding: 0 0.25rem;
+  border: 0;
+  border-bottom: 1px solid var(--pci-borda);
+  background: none;
+  color: var(--pci-texto);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.linha i {
+  color: var(--pci-texto-mudo);
+  font-size: 1.125rem;
+}
+
+.externo {
+  margin-left: auto;
+  font-size: 0.75rem;
+}
+
+.nome {
+  font-weight: 600;
+  cursor: default;
+}
+
+.preparo {
+  font-size: 0.875rem;
+  color: var(--pci-texto-mudo);
+  cursor: default;
+}
+
+.sair,
+.sair i {
+  color: var(--pci-vermelho);
+}
+
+/* Modo foco: a navegação do formulário (formulario_pci) fica presa no rodapé */
+.foco :global(.pci-form-navegacao) {
+  position: sticky;
+  bottom: 0;
+  z-index: 20;
+  padding: 0.75rem 0 calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  background: var(--pci-superficie);
+  border-top: 1px solid var(--pci-borda);
+}
+
+/* Tablet e computador: a barra inferior vira coluna à esquerda */
+@media (min-width: 768px) {
+  .comBarra {
+    padding-left: 5.5rem;
+  }
+
+  .comBarra .conteudo {
+    padding-bottom: 0;
+  }
+
+  .barra {
+    inset: 0 auto 0 0;
+    width: 5.5rem;
+    grid-template-columns: none;
+    grid-auto-flow: row;
+    grid-auto-rows: min-content;
+    align-content: start;
+    gap: 0.25rem;
+    padding: calc(4rem + env(safe-area-inset-top, 0px)) 0.25rem 1rem max(0.25rem, env(safe-area-inset-left, 0px));
+    border-top: 0;
+    border-right: 1px solid var(--pci-borda);
+  }
+
+  .barra > * {
+    grid-column: auto;
+  }
+
+  .registrar {
+    order: -1;
+    margin-bottom: 0.5rem;
+  }
+
+  .registrar i {
+    margin-top: 0;
+  }
+
+  .mais {
+    margin-top: 0.5rem;
+  }
+}
+
+@media print {
+  .topo,
+  .barra {
+    display: none;
+  }
+
+  .comBarra {
+    padding-left: 0;
+  }
+}

@@ -1,0 +1,58 @@
+.bloco {
+  position: relative;
+  min-width: 0;
+}
+
+.cartao {
+  height: 100%;
+  padding: 1rem;
+  background: var(--pci-superficie);
+  border: 1px solid var(--pci-borda);
+  border-radius: var(--pci-raio-lg);
+  box-shadow: var(--pci-sombra);
+  transition: box-shadow 0.2s;
+}
+
+.cartao:hover {
+  box-shadow: var(--pci-sombra-md);
+}
+
+.semMoldura {
+  height: 100%;
+}
+
+.cabecalho {
+  margin-bottom: 0.75rem;
+}
+
+.cabecalho h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--pci-texto);
+}
+
+.cabecalho p {
+  margin: 0.125rem 0 0;
+  font-size: 0.75rem;
+  color: var(--pci-texto-mudo);
+}
+
+.corpo {
+  min-width: 0;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--pci-borda);
+}
+
+.desconhecido {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--pci-texto-fraco);
+}

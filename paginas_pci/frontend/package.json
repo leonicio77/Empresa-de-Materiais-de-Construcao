@@ -1,0 +1,33 @@
+{
+  "name": "paginas-pci-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Renderização React/TypeScript do componente paginas_pci. O build vai para ../static/paginas_pci/dist.",
+  "scripts": {
+    "build": "tsc --noEmit && vite build && vite build -c vite.sw.config.ts",
+    "dev:build": "vite build --watch --mode development",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "bootstrap-icons": "^1.13.1",
+    "chart.js": "^4.5.1",
+    "dompurify": "^3.4.16",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^24.19.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "fake-indexeddb": "^6.2.5",
+    "jsdom": "^29.1.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.0",
+    "vitest": "^5.0.1"
+  }
+}

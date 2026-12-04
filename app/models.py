@@ -1,5 +1,6 @@
 import calendar
 from decimal import ROUND_DOWN, Decimal
+from .validators import validar_cpf_cnpj
 
 from django.conf import settings
 from django.core.exceptions import ValidationError
@@ -18,7 +19,7 @@ def somar_meses(data, meses):
 
 class Cliente(models.Model):
     nome = models.CharField(max_length=100)
-    cpf_cnpj = models.CharField("CPF/CNPJ", max_length = 18, unique = True)
+    cpf_cnpj = models.CharField("CPF/CNPJ", max_length=18, validators=[validar_cpf_cnpj])    
     telefone = models.CharField(max_length=20)
     endereco = models.CharField("Endereço", max_length=255)
     email = models.EmailField(blank=True)

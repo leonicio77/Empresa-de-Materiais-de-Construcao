@@ -1,0 +1,835 @@
+[
+{
+  "model": "paginas_pci.aplicacao",
+  "pk": 1,
+  "fields": {
+    "slug": "loja",
+    "nome": "Materiais de Construção",
+    "objetivo": "Sistema de gestão para loja de materiais de construção: produtos, clientes, vendas, estoque e entregas.",
+    "descricao_barra_titulo": "Loja de Materiais",
+    "icone": "bi-building",
+    "cor_primaria": "#1f3a5f",
+    "ativo": true
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 1,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "clientes",
+    "titulo": "Clientes",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-people",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 1
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 2,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "editar-cliente",
+    "titulo": "Cliente",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-file-earmark",
+    "publica": false,
+    "modo": "foco",
+    "permissao": "",
+    "disponivel_offline": true,
+    "ativo": true,
+    "ordem": 2
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 3,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "fornecedores",
+    "titulo": "Fornedores",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-truck",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "",
+    "disponivel_offline": true,
+    "ativo": true,
+    "ordem": 3
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 4,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "editar-fornecedor",
+    "titulo": "Fornecedor",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-truck",
+    "publica": false,
+    "modo": "foco",
+    "permissao": "",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 4
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 5,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "categorias",
+    "titulo": "Categoria",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-tags",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 5
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 6,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "editar-categoria",
+    "titulo": "Categoria",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-tag",
+    "publica": false,
+    "modo": "foco",
+    "permissao": "",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 6
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 7,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "produtos",
+    "titulo": "Produto",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-box-seam",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 7
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 9,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "editar-produto",
+    "titulo": "Produto",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-box",
+    "publica": false,
+    "modo": "foco",
+    "permissao": "",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 8
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 10,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "funcionarios",
+    "titulo": "Funcionários",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-person-badge",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "app.view_funcionario",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 9
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 11,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "editar-funcionario",
+    "titulo": "Funcionário",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-person-vcard",
+    "publica": false,
+    "modo": "foco",
+    "permissao": "",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 10
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 1,
+  "fields": {
+    "pagina": 1,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 2,
+  "fields": {
+    "pagina": 2,
+    "ordem": 0,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 3,
+  "fields": {
+    "pagina": 3,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 4,
+  "fields": {
+    "pagina": 4,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 5,
+  "fields": {
+    "pagina": 5,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 6,
+  "fields": {
+    "pagina": 6,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 7,
+  "fields": {
+    "pagina": 7,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 8,
+  "fields": {
+    "pagina": 9,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 9,
+  "fields": {
+    "pagina": 10,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 10,
+  "fields": {
+    "pagina": 11,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 1,
+  "fields": {
+    "secao": 1,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-clientes",
+      "editar": {
+        "pagina": "editar-cliente"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 2,
+  "fields": {
+    "secao": 2,
+    "ordem": 1,
+    "tipo": "formulario",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "formulario_slug": "cadastro-cliente",
+      "botao_texto": "Salvar cliente",
+      "apos_salvar": {
+        "pagina": "clientes"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 3,
+  "fields": {
+    "secao": 3,
+    "ordem": 0,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-fornecedores",
+      "editar": {
+        "pagina": "editar-fornecedor"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 4,
+  "fields": {
+    "secao": 4,
+    "ordem": 1,
+    "tipo": "formulario",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "formulario_slug": "cadastro-fornecedor",
+      "botao_texto": "Salvar fornecedor",
+      "apos_salvar": {
+        "pagina": "fornecedores"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 5,
+  "fields": {
+    "secao": 5,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-categorias",
+      "editar": {
+        "pagina": "editar-categoria"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 6,
+  "fields": {
+    "secao": 6,
+    "ordem": 1,
+    "tipo": "formulario",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "formulario_slug": "cadastro-categoria",
+      "botao_texto": "Salvar categoria",
+      "apos_salvar": {
+        "pagina": "categorias"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 7,
+  "fields": {
+    "secao": 7,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-produtos",
+      "editar": {
+        "pagina": "editar-produto"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 8,
+  "fields": {
+    "secao": 8,
+    "ordem": 1,
+    "tipo": "formulario",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "formulario_slug": "cadastro-produto",
+      "botao_texto": "Salvar produto",
+      "apos_salvar": {
+        "pagina": "produtos"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 9,
+  "fields": {
+    "secao": 9,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-funcionarios",
+      "editar": {
+        "pagina": "editar-funcionario"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 10,
+  "fields": {
+    "secao": 10,
+    "ordem": 1,
+    "tipo": "formulario",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "formulario_slug": "cadastro-funcionario",
+      "botao_texto": "Salvar funcionário",
+      "apos_salvar": {
+        "pagina": "funcionarios"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "formulario_pci.formulario",
+  "pk": 1,
+  "fields": {
+    "slug": "cadastro-cliente",
+    "nome": "Cadastro de cliente",
+    "descricao": "Cadastro e edição de clientes",
+    "auto_model": "app.Cliente",
+    "campos_auto": [
+      "nome",
+      "cpf_cnpj",
+      "telefone",
+      "endereco",
+      "email"
+    ],
+    "handler": "",
+    "publica": false,
+    "permissao": "",
+    "permite_edicao": true,
+    "permite_criacao": true,
+    "ativo": true
+  }
+},
+{
+  "model": "formulario_pci.formulario",
+  "pk": 2,
+  "fields": {
+    "slug": "cadastro-fornecedor",
+    "nome": "Cadastro de Fornecedor",
+    "descricao": "Cadastro e edição de fornecedores.",
+    "auto_model": "app.Fornecedor",
+    "campos_auto": [
+      "nome",
+      "cpf_cnpj",
+      "telefone",
+      "endereco",
+      "email"
+    ],
+    "handler": "",
+    "publica": false,
+    "permissao": "",
+    "permite_edicao": true,
+    "permite_criacao": true,
+    "ativo": true
+  }
+},
+{
+  "model": "formulario_pci.formulario",
+  "pk": 3,
+  "fields": {
+    "slug": "cadastro-categoria",
+    "nome": "Cadastro de categoria",
+    "descricao": "",
+    "auto_model": "app.Categoria",
+    "campos_auto": [
+      "nome"
+    ],
+    "handler": "",
+    "publica": false,
+    "permissao": "",
+    "permite_edicao": true,
+    "permite_criacao": true,
+    "ativo": true
+  }
+},
+{
+  "model": "formulario_pci.formulario",
+  "pk": 4,
+  "fields": {
+    "slug": "cadastro-produto",
+    "nome": "Cadastro de produto",
+    "descricao": "Cadastro e edição de produtos.",
+    "auto_model": "app.Produto",
+    "campos_auto": [
+      "nome",
+      "descricao",
+      "categoria",
+      "fornecedor",
+      "estoque_minimo",
+      "preco_unidade",
+      "m2"
+    ],
+    "handler": "",
+    "publica": false,
+    "permissao": "",
+    "permite_edicao": false,
+    "permite_criacao": true,
+    "ativo": true
+  }
+},
+{
+  "model": "formulario_pci.formulario",
+  "pk": 5,
+  "fields": {
+    "slug": "cadastro-funcionario",
+    "nome": "Cadastro de funcionario",
+    "descricao": "",
+    "auto_model": "app.Funcionario",
+    "campos_auto": [
+      "nome",
+      "cpf",
+      "telefone",
+      "endereco",
+      "email",
+      "cargo",
+      "salario",
+      "percentual_comissao"
+    ],
+    "handler": "",
+    "publica": false,
+    "permissao": "app.change_funcionario",
+    "permite_edicao": true,
+    "permite_criacao": true,
+    "ativo": true
+  }
+},
+{
+  "model": "formulario_pci.formulariocampo",
+  "pk": 1,
+  "fields": {
+    "tipo": "telefone",
+    "label": "",
+    "obrigatorio": null,
+    "ordem": 1,
+    "visivel": true,
+    "mostrar_se": null,
+    "formula": "",
+    "somente_leitura": false,
+    "formulario": 1,
+    "nome": "telefone",
+    "config": {},
+    "etapa": null
+  }
+},
+{
+  "model": "formulario_pci.formulariocampo",
+  "pk": 2,
+  "fields": {
+    "tipo": "telefone",
+    "label": "",
+    "obrigatorio": null,
+    "ordem": 1,
+    "visivel": true,
+    "mostrar_se": null,
+    "formula": "",
+    "somente_leitura": false,
+    "formulario": 2,
+    "nome": "telefone",
+    "config": {},
+    "etapa": null
+  }
+},
+{
+  "model": "formulario_pci.formulariocampo",
+  "pk": 3,
+  "fields": {
+    "tipo": "cnpj",
+    "label": "",
+    "obrigatorio": null,
+    "ordem": 2,
+    "visivel": true,
+    "mostrar_se": null,
+    "formula": "",
+    "somente_leitura": false,
+    "formulario": 2,
+    "nome": "cpf_cnpj",
+    "config": {},
+    "etapa": null
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 1,
+  "fields": {
+    "slug": "lista-de-clientes",
+    "nome": "Lista de clientes",
+    "descricao": "Consulta de clientes cadastrados.",
+    "auto_model": "app.Cliente",
+    "campos_auto": [
+      "nome",
+      "cpf_cnpj",
+      "telefone",
+      "email"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "nome",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": 0,
+    "filtros": [],
+    "permite_exportar": true,
+    "publica": false,
+    "permissao": "",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 2,
+  "fields": {
+    "slug": "lista-de-fornecedores",
+    "nome": "Lista de Fornecedores",
+    "descricao": "Consulta de Fornecedores cadastrados",
+    "auto_model": "app.Fornecedor",
+    "campos_auto": [
+      "nome",
+      "cpf_cnpj",
+      "telefone",
+      "email"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "nome",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": 0,
+    "filtros": [],
+    "permite_exportar": true,
+    "publica": false,
+    "permissao": "",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 3,
+  "fields": {
+    "slug": "lista-de-categorias",
+    "nome": "Lista de categorias",
+    "descricao": "",
+    "auto_model": "app.Categoria",
+    "campos_auto": [
+      "nome"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "nome",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": 0,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 4,
+  "fields": {
+    "slug": "lista-de-produtos",
+    "nome": "Lista de produtos",
+    "descricao": "",
+    "auto_model": "app.Produto",
+    "campos_auto": [
+      "nome",
+      "descricao",
+      "categoria",
+      "fornecedor",
+      "estoque_minimo",
+      "preco_unidade",
+      "m2"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "nome",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": 0,
+    "filtros": [],
+    "permite_exportar": true,
+    "publica": false,
+    "permissao": "",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 5,
+  "fields": {
+    "slug": "lista-de-funcionarios",
+    "nome": "Lista de funcionários",
+    "descricao": "",
+    "auto_model": "app.Funcionario",
+    "campos_auto": [
+      "nome",
+      "cargo",
+      "telefone",
+      "email"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "nome",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": 0,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "app.view_funcionario",
+    "ativo": true
+  }
+}
+]

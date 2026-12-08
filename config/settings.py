@@ -133,5 +133,5 @@ STATICFILES_DIRS = [BASE_DIR / 'static']
 LOGIN_URL = 'login'
 LOGIN_REDIRECT_URL = 'home'
 LOGOUT_REDIRECT_URL = 'login'
-FORMULARIO_PCI_MODELS_PERMITIDOS = ["app.Cliente", "app.Fornecedor", "app.Categoria", "app.Produto", "app.Funcionario", "app.Despesa", "app.Promocao"]
-EXIBICAO_PCI_MODELS_PERMITIDOS = ["app.Cliente", "app.Fornecedor", "app.Categoria", "app.Produto", "app.Funcionario", "app.Despesa", "app.Promocao"]
+FORMULARIO_PCI_MODELS_PERMITIDOS = ["app.Cliente", "app.Fornecedor", "app.Categoria", "app.Produto", "app.Funcionario", "app.Despesa", "app.Promocao", "app.MovimentacaoEstoque", "app.Pedido", "app.ItemPedido", "app.Compra", "app.ItemCompra", "app.Entrega"]
+EXIBICAO_PCI_MODELS_PERMITIDOS = ["app.Cliente", "app.Fornecedor", "app.Categoria", "app.Produto", "app.Funcionario", "app.Despesa", "app.Promocao", "app.MovimentacaoEstoque", "app.Pedido", "app.ItemPedido", "app.Compra", "app.ItemCompra", "app.Entrega"]

@@ -193,6 +193,312 @@
   }
 },
 {
+  "model": "paginas_pci.pagina",
+  "pk": 12,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "despesas",
+    "titulo": "Despesas",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-cash-coin",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "app.view_despesa",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 11
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 13,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "editar-despesa",
+    "titulo": "Despesa",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-receipt",
+    "publica": false,
+    "modo": "foco",
+    "permissao": "app.change_despesa",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 12
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 14,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "promocoes",
+    "titulo": "Promoções",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-percent",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "app.view_promocao",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 13
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 15,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "editar-promocao",
+    "titulo": "Promoção",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-tag",
+    "publica": false,
+    "modo": "foco",
+    "permissao": "app.change_promocao",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 14
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 16,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "movimentacoes",
+    "titulo": "Movimentações de estoque",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-arrow-left-right",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "app.view_movimentacaoestoque",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 15
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 17,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "nova-movimentacao",
+    "titulo": "Nova movimentação",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-plus-circle",
+    "publica": false,
+    "modo": "foco",
+    "permissao": "app.add_movimentacaoestoque",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 16
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 18,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "pedidos",
+    "titulo": "Pedidos",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-cart",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "app.view_pedido",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 17
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 19,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "editar-pedido",
+    "titulo": "Pedido",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-cart-plus",
+    "publica": false,
+    "modo": "foco",
+    "permissao": "app.add_pedido",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 18
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 20,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "compras",
+    "titulo": "Compras",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-bag",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "app.view_compra",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 19
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 21,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "editar-compra",
+    "titulo": "Compra",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-bag-plus",
+    "publica": false,
+    "modo": "foco",
+    "permissao": "app.add_compra",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 20
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 23,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "entregas",
+    "titulo": "Entregas",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-truck",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "app.view_entrega",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 21
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 24,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "editar-entrega",
+    "titulo": "Entrega",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-geo-alt",
+    "publica": false,
+    "modo": "foco",
+    "permissao": "app.change_entrega",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 22
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 25,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "vendas",
+    "titulo": "Vendas",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-receipt-cutoff",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "app.view_venda",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 23
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 26,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "pagamentos",
+    "titulo": "Pagamentos",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-cash-stack",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "app.view_pagamento",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 24
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 27,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "devolucoes",
+    "titulo": "Devoluções",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-arrow-return-left",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "app.view_devolucao",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 25
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 28,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "comissoes",
+    "titulo": "Comissões",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-percent",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "app.view_comissao",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 26
+  }
+},
+{
+  "model": "paginas_pci.pagina",
+  "pk": 29,
+  "fields": {
+    "aplicacao": 1,
+    "slug": "parcelas",
+    "titulo": "Parcelas",
+    "descricao_barra_titulo": "",
+    "meta_description": "",
+    "icone": "bi-calendar-check",
+    "publica": false,
+    "modo": "normal",
+    "permissao": "app.view_parcela",
+    "disponivel_offline": false,
+    "ativo": true,
+    "ordem": 27
+  }
+},
+{
   "model": "paginas_pci.paginasecao",
   "pk": 1,
   "fields": {
@@ -314,6 +620,227 @@
   "pk": 10,
   "fields": {
     "pagina": 11,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 11,
+  "fields": {
+    "pagina": 12,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 12,
+  "fields": {
+    "pagina": 13,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 13,
+  "fields": {
+    "pagina": 14,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 14,
+  "fields": {
+    "pagina": 15,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 15,
+  "fields": {
+    "pagina": 16,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 16,
+  "fields": {
+    "pagina": 17,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 17,
+  "fields": {
+    "pagina": 18,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 18,
+  "fields": {
+    "pagina": 19,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 19,
+  "fields": {
+    "pagina": 20,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 20,
+  "fields": {
+    "pagina": 21,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 22,
+  "fields": {
+    "pagina": 23,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 23,
+  "fields": {
+    "pagina": 24,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 24,
+  "fields": {
+    "pagina": 25,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 25,
+  "fields": {
+    "pagina": 26,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 26,
+  "fields": {
+    "pagina": 27,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 27,
+  "fields": {
+    "pagina": 28,
+    "ordem": 1,
+    "titulo": "",
+    "subtitulo": "",
+    "layout_colunas": "1",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.paginasecao",
+  "pk": 28,
+  "fields": {
+    "pagina": 29,
     "ordem": 1,
     "titulo": "",
     "subtitulo": "",
@@ -528,6 +1055,334 @@
   }
 },
 {
+  "model": "paginas_pci.blococonteudo",
+  "pk": 11,
+  "fields": {
+    "secao": 11,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-despesas",
+      "editar": {
+        "pagina": "editar-despesa"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 12,
+  "fields": {
+    "secao": 12,
+    "ordem": 1,
+    "tipo": "formulario",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "formulario_slug": "cadastro-despesa",
+      "botao_texto": "Salvar despesa",
+      "apos_salvar": {
+        "pagina": "despesas"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 13,
+  "fields": {
+    "secao": 13,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-promocoes",
+      "editar": {
+        "pagina": "editar-promocao"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 14,
+  "fields": {
+    "secao": 14,
+    "ordem": 1,
+    "tipo": "formulario",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "formulario_slug": "cadastro-promocao",
+      "botao_texto": "Salvar promoção",
+      "apos_salvar": {
+        "pagina": "promocoes"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 15,
+  "fields": {
+    "secao": 15,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-movimentacoes"
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 16,
+  "fields": {
+    "secao": 16,
+    "ordem": 1,
+    "tipo": "formulario",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "formulario_slug": "cadastro-movimentacao",
+      "botao_texto": "Registrar movimentação",
+      "apos_salvar": {
+        "pagina": "movimentacoes"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 17,
+  "fields": {
+    "secao": 17,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-pedidos",
+      "editar": {
+        "pagina": "editar-pedido"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 18,
+  "fields": {
+    "secao": 18,
+    "ordem": 1,
+    "tipo": "formulario",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "formulario_slug": "cadastro-pedido",
+      "botao_texto": "Salvar pedido",
+      "apos_salvar": {
+        "pagina": "pedidos"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 19,
+  "fields": {
+    "secao": 19,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-compras",
+      "editar": {
+        "pagina": "editar-compra"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 20,
+  "fields": {
+    "secao": 20,
+    "ordem": 1,
+    "tipo": "formulario",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "formulario_slug": "cadastro-compra",
+      "botao_texto": "Salvar compra",
+      "apos_salvar": {
+        "pagina": "compras"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 22,
+  "fields": {
+    "secao": 22,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-entregas",
+      "editar": {
+        "pagina": "editar-entrega"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 23,
+  "fields": {
+    "secao": 23,
+    "ordem": 1,
+    "tipo": "formulario",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "formulario_slug": "cadastro-entrega",
+      "botao_texto": "Salvar entrega",
+      "apos_salvar": {
+        "pagina": "entregas"
+      }
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 24,
+  "fields": {
+    "secao": 24,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-vendas"
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 25,
+  "fields": {
+    "secao": 25,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-pagamentos"
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 26,
+  "fields": {
+    "secao": 26,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-devolucoes"
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 27,
+  "fields": {
+    "secao": 27,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-comissoes"
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
+  "model": "paginas_pci.blococonteudo",
+  "pk": 28,
+  "fields": {
+    "secao": 28,
+    "ordem": 1,
+    "tipo": "exibicao",
+    "titulo": "",
+    "subtitulo": "",
+    "configuracao": {
+      "exibicao_slug": "lista-de-parcelas"
+    },
+    "datasource": "",
+    "css_classes": "",
+    "visivel": true
+  }
+},
+{
   "model": "formulario_pci.formulario",
   "pk": 1,
   "fields": {
@@ -644,6 +1499,138 @@
   }
 },
 {
+  "model": "formulario_pci.formulario",
+  "pk": 6,
+  "fields": {
+    "slug": "cadastro-despesa",
+    "nome": "Cadastro de despesas",
+    "descricao": "",
+    "auto_model": "app.Despesa",
+    "campos_auto": [
+      "tipo",
+      "descricao",
+      "valor",
+      "vencimento",
+      "data_pagamento"
+    ],
+    "handler": "",
+    "publica": false,
+    "permissao": "app.change_despesa",
+    "permite_edicao": true,
+    "permite_criacao": true,
+    "ativo": true
+  }
+},
+{
+  "model": "formulario_pci.formulario",
+  "pk": 7,
+  "fields": {
+    "slug": "cadastro-promocao",
+    "nome": "Cadastro de promoções",
+    "descricao": "",
+    "auto_model": "app.Promocao",
+    "campos_auto": [
+      "nome",
+      "produtos",
+      "desconto",
+      "data_inicio",
+      "data_fim"
+    ],
+    "handler": "",
+    "publica": false,
+    "permissao": "app.change_promocao",
+    "permite_edicao": true,
+    "permite_criacao": true,
+    "ativo": true
+  }
+},
+{
+  "model": "formulario_pci.formulario",
+  "pk": 8,
+  "fields": {
+    "slug": "cadastro-movimentacao",
+    "nome": "Cadastro de movimentação de estoque",
+    "descricao": "",
+    "auto_model": "app.MovimentacaoEstoque",
+    "campos_auto": [
+      "produto",
+      "tipo",
+      "quantidade",
+      "observacao"
+    ],
+    "handler": "",
+    "publica": false,
+    "permissao": "app.add_movimentacaoestoque",
+    "permite_edicao": false,
+    "permite_criacao": true,
+    "ativo": true
+  }
+},
+{
+  "model": "formulario_pci.formulario",
+  "pk": 9,
+  "fields": {
+    "slug": "cadastro-pedido",
+    "nome": "Cadastro de pedido",
+    "descricao": "",
+    "auto_model": "app.Pedido",
+    "campos_auto": [
+      "cliente",
+      "vendedor",
+      "desconto"
+    ],
+    "handler": "",
+    "publica": false,
+    "permissao": "app.add_pedido",
+    "permite_edicao": true,
+    "permite_criacao": true,
+    "ativo": true
+  }
+},
+{
+  "model": "formulario_pci.formulario",
+  "pk": 10,
+  "fields": {
+    "slug": "cadastro-compra",
+    "nome": "Cadastro de compra",
+    "descricao": "",
+    "auto_model": "app.Compra",
+    "campos_auto": [
+      "fornecedor"
+    ],
+    "handler": "",
+    "publica": false,
+    "permissao": "app.add_compra",
+    "permite_edicao": false,
+    "permite_criacao": true,
+    "ativo": true
+  }
+},
+{
+  "model": "formulario_pci.formulario",
+  "pk": 11,
+  "fields": {
+    "slug": "cadastro-entrega",
+    "nome": "Cadastro de entrega",
+    "descricao": "",
+    "auto_model": "app.Entrega",
+    "campos_auto": [
+      "venda",
+      "endereco",
+      "data_prevista",
+      "frete",
+      "entregador",
+      "status"
+    ],
+    "handler": "",
+    "publica": false,
+    "permissao": "app.change_entrega",
+    "permite_edicao": true,
+    "permite_criacao": true,
+    "ativo": true
+  }
+},
+{
   "model": "formulario_pci.formulariocampo",
   "pk": 1,
   "fields": {
@@ -694,6 +1681,43 @@
     "formulario": 2,
     "nome": "cpf_cnpj",
     "config": {},
+    "etapa": null
+  }
+},
+{
+  "model": "formulario_pci.formularioinline",
+  "pk": 1,
+  "fields": {
+    "formulario": 9,
+    "relacao": "itens",
+    "label": "Itens do pedido",
+    "campos_auto": [
+      "produto",
+      "quantidade"
+    ],
+    "min_linhas": 1,
+    "max_linhas": null,
+    "linhas_fixas": false,
+    "ordem": 1,
+    "etapa": null
+  }
+},
+{
+  "model": "formulario_pci.formularioinline",
+  "pk": 2,
+  "fields": {
+    "formulario": 10,
+    "relacao": "itens",
+    "label": "Itens de compra",
+    "campos_auto": [
+      "produto",
+      "quantidade",
+      "custo"
+    ],
+    "min_linhas": 1,
+    "max_linhas": null,
+    "linhas_fixas": false,
+    "ordem": 1,
     "etapa": null
   }
 },
@@ -785,12 +1809,11 @@
     "auto_model": "app.Produto",
     "campos_auto": [
       "nome",
-      "descricao",
-      "categoria",
-      "fornecedor",
+      "categoria__nome",
+      "fornecedor__nome",
+      "qtd_estoque",
       "estoque_minimo",
-      "preco_unidade",
-      "m2"
+      "preco_unidade"
     ],
     "colunas_calculadas": [],
     "ordenar_por": "nome",
@@ -829,6 +1852,317 @@
     "permite_exportar": false,
     "publica": false,
     "permissao": "app.view_funcionario",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 6,
+  "fields": {
+    "slug": "lista-de-despesas",
+    "nome": "Lista de despesas",
+    "descricao": "",
+    "auto_model": "app.Despesa",
+    "campos_auto": [
+      "tipo",
+      "descricao",
+      "valor",
+      "vencimento",
+      "data_pagamento"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "vencimento",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": 0,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "app.view_despesa",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 7,
+  "fields": {
+    "slug": "lista-de-promocoes",
+    "nome": "Lista de promoções",
+    "descricao": "",
+    "auto_model": "app.Promocao",
+    "campos_auto": [
+      "nome",
+      "desconto",
+      "data_inicio",
+      "data_fim"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "-data_inicio",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": 0,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "app.view_promocao",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 8,
+  "fields": {
+    "slug": "lista-de-movimentacoes",
+    "nome": "Lista de movimentações",
+    "descricao": "",
+    "auto_model": "app.MovimentacaoEstoque",
+    "campos_auto": [
+      "data",
+      "produto__nome",
+      "tipo",
+      "quantidade",
+      "observacao"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "-data",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": 0,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "app.view_movimentacaoestoque",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 9,
+  "fields": {
+    "slug": "lista-de-pedidos",
+    "nome": "Lista de pedidos",
+    "descricao": "",
+    "auto_model": "app.Pedido",
+    "campos_auto": [
+      "id",
+      "data",
+      "cliente__nome",
+      "vendedor__nome",
+      "desconto",
+      "status"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "-data",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": 0,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "app.view_pedido",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 10,
+  "fields": {
+    "slug": "lista-de-compras",
+    "nome": "Lista de compras",
+    "descricao": "",
+    "auto_model": "app.Compra",
+    "campos_auto": [
+      "id",
+      "data",
+      "fornecedor__nome",
+      "status"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "-data",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": null,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "app.view_compra",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 11,
+  "fields": {
+    "slug": "lista-de-entregas",
+    "nome": "Lista de entregas",
+    "descricao": "",
+    "auto_model": "app.Entrega",
+    "campos_auto": [
+      "id",
+      "endereco",
+      "data_prevista",
+      "entregador__nome",
+      "frete",
+      "status"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "data_prevista",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": 0,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "app.view_entrega",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 12,
+  "fields": {
+    "slug": "lista-de-vendas",
+    "nome": "Lista de vendas",
+    "descricao": "",
+    "auto_model": "app.Venda",
+    "campos_auto": [
+      "id",
+      "data",
+      "pedido__cliente__nome",
+      "pedido__vendedor__nome",
+      "forma_pagamento",
+      "parcelas",
+      "status"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "-data",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": 0,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "app.view_venda",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 13,
+  "fields": {
+    "slug": "lista-de-pagamentos",
+    "nome": "Lista de pagamentos",
+    "descricao": "",
+    "auto_model": "app.Pagamento",
+    "campos_auto": [
+      "venda__id",
+      "venda__pedido__cliente__nome",
+      "valor",
+      "forma",
+      "data"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "-data",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": 0,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "app.view_pagamento",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 14,
+  "fields": {
+    "slug": "lista-de-devolucoes",
+    "nome": "Lista de devoluções",
+    "descricao": "",
+    "auto_model": "app.Devolucao",
+    "campos_auto": [
+      "venda__id",
+      "produto__nome",
+      "quantidade",
+      "motivo",
+      "data"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "-data",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": null,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "app.view_devolucao",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 15,
+  "fields": {
+    "slug": "lista-de-comissoes",
+    "nome": "Lista de comissões",
+    "descricao": "",
+    "auto_model": "app.Comissao",
+    "campos_auto": [
+      "vendedor__nome",
+      "data_inicio",
+      "data_fim",
+      "valor_vendas",
+      "percentual",
+      "valor_comissao"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "-id",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": null,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "app.view_comissao",
+    "ativo": true
+  }
+},
+{
+  "model": "exibicao_pci.exibicao",
+  "pk": 16,
+  "fields": {
+    "slug": "lista-de-parcelas",
+    "nome": "Lista de parcelas",
+    "descricao": "",
+    "auto_model": "app.Parcela",
+    "campos_auto": [
+      "venda__id",
+      "venda__pedido__cliente__nome",
+      "numero",
+      "valor",
+      "vencimento"
+    ],
+    "colunas_calculadas": [],
+    "ordenar_por": "vencimento",
+    "paginacao": 25,
+    "busca": true,
+    "busca_qrcode": false,
+    "offline_limite": null,
+    "filtros": [],
+    "permite_exportar": false,
+    "publica": false,
+    "permissao": "app.view_parcela",
     "ativo": true
   }
 }
